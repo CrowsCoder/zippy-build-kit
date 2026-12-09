@@ -15,7 +15,7 @@ Unzip it, then open `READ ME FIRST.txt`.
 
 ## Status
 
-This is version 1. The first Zippy is still being built from this guide, so no Zippy
+This is version 2. The first Zippy is still being built from this guide, so no Zippy
 has been finished end to end yet. Some parts depend on checks with real bought parts
 (guide, Stage 4), and not every print file has been test-printed in its current form.
 Print the test coupon first, and print one part at a time until you trust your printer.
@@ -25,7 +25,7 @@ Print the test coupon first, and print one part at a time until you trust your p
 - **Parts:** about $1,960 with the Bambu Lab H2S printer, about $761 without it,
   plus a Mac mini M4, shipping and tax. Prices were seen in late 2026.
   Shops change their prices and links: check each one.
-- **Printing:** about 171 hours and 2.6 kg of ASA.
+- **Printing:** about 165 hours and 2.5 kg of ASA.
 - **Skills:** soldering small wires, heat-set inserts, gluing, painting, and uploading a sketch
   with the Arduino IDE.
 
@@ -33,7 +33,7 @@ Print the test coupon first, and print one part at a time until you trust your p
 
 | Folder | What it holds |
 |---|---|
-| `1 Build Guide` | Step-by-step guide (open `index.html` in a web browser), Stages 1 to 16, with pictures of every part and every connection. Stage 2 is the purchase list, with a price and a Buy link on each row. |
+| `1 Build Guide` | Step-by-step guide (open `index.html` in a web browser), Stages 1 to 16, with pictures of every part and every connection, and a labelled picture for every instruction paragraph. Stage 2 is the purchase list, with a price and a Buy link on each row. |
 | `2 Sliced for Bambu H2S` | Ready-to-print files for a Bambu Lab H2S (0.4 mm nozzle, textured PEI plate, Bambu ASA). |
 | `3 Print Files (STL)` | The same parts as STL files, for any other printer. Print them in ASA. |
 | `4 Shopping List` | The purchase list as a spreadsheet file (CSV), with shop links. |
